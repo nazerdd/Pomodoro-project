@@ -1,0 +1,131 @@
+/* 1. TÜM SAYFA AYARLARI */
+body {
+    /* Playfair Display fontunu tüm sayfaya yayıyoruz */
+    font-family: "Playfair Display", serif;
+    background-color: #080603; /* Koyu arka plan */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; 
+    margin: 0;
+}
+
+/* 2. ANA KUTU (Sol ve Sağ Yan Yana) */
+.main-container {
+    display: flex;
+    align-items: flex-start; /* Elemanları yukarıdan hizalar */
+    gap: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+/* 3. SOL TARAF: POMODORO */
+.pomodoro-section {
+    text-align: center;
+}
+
+#profil-resmi {
+    width: 200px; /* Boyutu biraz dengeledik */
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgb(250, 243, 243);
+    margin-bottom: 20px;
+}
+
+#zaman {
+    font-size: 80px;
+    margin: 20px;
+    background: #e74c3c;
+    padding: 20px 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* BUTONLARIN YAN YANA DURMASI İÇİN */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-family: inherit; /* Body'deki fontu kullanır */
+}
+
+#baslatBtn { background-color: #27ae60; color: white; }
+#durdurBtn { background-color: #a84084; color: white; }
+#sifirlaBtn { background-color: #7f8c8d; color: white; }
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* 4. SAĞ TARAF: TO-DO SECTION */
+.todo-section {
+    width: 350px;           /* Biraz daha genişlettik */
+    min-height: 500px;      /* Kutunun minimum uzunluğunu artırdık */
+    background: white;
+    color: #333;
+    padding: 25px;          /* İç boşluğu artırdık */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column; /* İçerikleri dikey hizala */
+}
+
+#todoList {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-top: 20px;
+    flex-grow: 1;           /* Liste alanının kutuyu doldurmasını sağlar */
+    overflow-y: auto;       /* Çok fazla görev olursa kaydırma çubuğu çıkar */
+    max-height: 400px;      /* Çok fazla uzayıp sayfayı bozmasın diye sınır */
+}
+
+.todo-section h2 {
+    font-style: italic;
+    font-weight: 800;
+    color: #2c3e50;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.todo-input-group {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+#todoInput {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    flex: 1;
+}
+
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #27ae60;
+    font-weight: bold;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Naz'ın Pomodoro & To-Do</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <div class="pomodoro-section">
+            <h1>Pomodoro Sayacı</h1>
+            <h3 id="durum">Odaklanma Zamanı! 💻</h3>
+            <h4 id="tur">Tamamlanan Tur: 0</h4>
+            
+            <img src="foto.png" alt="Motive" id="profil-resmi">
+            
+            <h2 id="zaman">25:00</h2>
+            
+            <div class="buttons">
+                <button id="baslatBtn">BAŞLAT</button>
+                <button id="durdurBtn">DURDUR</button>
+                <button id="sifirlaBtn">SIFIRLA</button>
+            </div>
+        </div>
+
+        <div class="todo-section">
+            <h2>Görevlerim</h2>
+            <div class="todo-input-group">
+                <input type="text" id="todoInput" placeholder="Yeni görev ekle...">
+                <button id="ekleBtn">+</button>
+            </div>
+            <ul id="todoList">
+                </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
